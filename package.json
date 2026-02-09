@@ -1,0 +1,26 @@
+{
+  "name": "clawcue-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "coingecko-api": "^1.0.10",
+    "dotenv": "^17.2.4",
+    "fast-xml-parser": "^5.3.5",
+    "luxon": "^3.7.2",
+    "nanoid": "^5.1.6",
+    "node-cache": "^5.1.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^2.7.0",
+    "rss-parser": "^3.13.0",
+    "telegraf": "^4.16.3"
+  }
+}
